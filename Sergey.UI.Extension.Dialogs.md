@@ -1,4 +1,7 @@
-<details>
-    <summary>Details</summary>
-    Something small enough to escape casual notice.
-</details>
+# Classes
+## MessageBox
+Analogue of MessageBox from the standard library
+### Methods
+Name|Description
+-|-
+rr|rr
