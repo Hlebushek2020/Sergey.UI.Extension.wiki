@@ -20,12 +20,13 @@ Light|0|
 Dark|1|
 # Structures
 ## DisplayTheme
- public DisplayTheme(Theme value)
-        {
-            Value = value;
-        }
-Theme Value { get; }
-  public string Display
-        {
-            get
 Used to display the theme title in Russian
+### Constructors
+Name|Description
+-|-
+DisplayTheme(Theme)|
+### Properties
+Name|Description
+-|-
+Value|
+Display|
