@@ -4,29 +4,29 @@ Contains constants for uniform theme resource identifiers and a method for obtai
 ### Properties
 Name|Description
 -|-
-Light|
-Dark|
+Light|Returns uri for light theme
+Dark|Returns uri for dark theme
 ### Methods
 Name|Description
 -|-
-Get()|
+Get()|Returns the Uri of the given theme
 # Enums
 ## Theme
 Contains the constants of all available themes
 ### Fields
 Value|Number Value|Description
 -|-|-
-Light|0|
-Dark|1|
+Light|0|Light theme
+Dark|1|Dark theme
 # Structures
 ## DisplayTheme
 Used to display the theme title in Russian
 ### Constructors
 Name|Description
 -|-
-DisplayTheme(Theme)|
+DisplayTheme(Theme)|Initializes a new instance of the class P P for the given theme
 ### Properties
 Name|Description
 -|-
-Value|
-Display|
+Value|Returns the theme
+Display|Returns the theme name in Russian
