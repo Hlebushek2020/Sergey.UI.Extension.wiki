@@ -13,9 +13,11 @@ Get()|
 # Enums
 ## Theme
 Contains the constants of all available themes
-        Light = 0,
-
-        Dark = 1
+### Fields
+Value|Number Value|Description
+-|-|-
+Light|0|
+Dark|1|
 # Structures
 ## DisplayTheme
  public DisplayTheme(Theme value)
