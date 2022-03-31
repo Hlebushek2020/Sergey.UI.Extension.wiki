@@ -24,7 +24,7 @@ Used to display the theme title in Russian
 ### Constructors
 Name|Description
 -|-
-DisplayTheme(Theme)|Initializes a new instance of the class P P for the given theme
+DisplayTheme(Theme)|Initializes a new instance of the DisplayTheme structure for the given theme
 ### Properties
 Name|Description
 -|-
