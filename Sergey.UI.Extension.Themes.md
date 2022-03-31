@@ -30,3 +30,7 @@ Name|Description
 -|-
 Value|Returns the theme
 Display|Returns the theme name in Russian
+### Methods
+Name|Description
+-|-
+GetThemes()|Returns a list of themes to display
