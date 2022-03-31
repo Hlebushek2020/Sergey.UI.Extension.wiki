@@ -1,1 +1,4 @@
-Welcome to the Sergey.UI.Extension wiki!
+<details>
+    <summary>Details</summary>
+    Something small enough to escape casual notice.
+</details>
