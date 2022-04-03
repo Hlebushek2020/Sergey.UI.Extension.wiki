@@ -1,2 +1,2 @@
-Sergey.UI.Extension.Dialogs
-Sergey.UI.Extension.Themes
+- Sergey.UI.Extension.Dialogs
+- Sergey.UI.Extension.Themes
